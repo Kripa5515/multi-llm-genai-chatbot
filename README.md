@@ -1,20 +1,20 @@
-# 🤖 Multi-LLM Interactive AI Chat Assistant
+# Multi-LLM Interactive AI Chat Assistant
 
 An interactive AI Chatbot built with Python and Streamlit that dynamically routes prompts to multiple Large Language Model (LLM) providers like OpenAI and Google Gemini based on dynamic JSON configurations.
 
-## ✨ Features
+## Features
 - **Dynamic Provider Routing:** Switch between OpenAI and Google Gemini effortlessly via `config.json`.
 - **Conversation Memory:** Retains chat history within the active Streamlit session.
 - **Configurable Parameters:** Tailor `temperature`, `top_p`, and `max_tokens` per model provider.
 - **Clean Chat Interface:** Streamlit-powered native messaging UI with a quick reset option.
 
-## 🛠️ Tech Stack
+## Tech Stack
 - **Language:** Python 3.10+
 - **Frontend UI:** Streamlit
 - **LLMs / APIs:** OpenAI API (`gpt-4o-mini`), Google Gemini API (`gemini-3.6-flash`)
 - **Config & Env:** `python-dotenv`, JSON-based dynamic routing
 
-## 🚀 Quick Setup & Local Execution
+## Quick Setup & Local Execution
 
 1. **Clone the repository:**
    ```bash
